@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="InternshipTask.App/InternshipTask.App.csproj" />
+  <Project Path="InternshipTask.Tests/InternshipTask.Tests.csproj" />
 </Solution>
